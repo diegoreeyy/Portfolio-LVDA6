@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+<link rel="icon" type="image/jpeg" href="images/image.png">
+<title>Portfolio de Diego</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <h1>Velada del Ibai, LVDA 6</h1>
+
+    <p>Este año Ibai vuelve a hacer <strong>historia</strong> una vez más prometiendo ser el <strong>evento más mediático</strong> del mundo</p>
+
+    <p>Esta página web está construída a partir de<strong> HTML y CSS</strong> básicos</p>
+
+    <nav>
+        <a href="#boxeadores">Boxeadores</a>
+        <a href="#combates">Combates</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#ganadores">Ganadores</a>
+
+    </nav>
+
+    <image
+        src="images/fotoVelada.webp"
+        width="300"
+        alt="Una fotografía muy épica de la velada"
+        title="La Velada del Año 6"
+    >
+    <div class="cardList">
+        <span id="boxeadores" class="cardHeader">Boxeadores Favoritos🥊</span>
+        <ul>
+            <li>Grefg</li>
+            <li>Roro</li>
+            <li>Lit Killah</li>            
+        </ul>
+    </div>
+
+    <div class="cardList">
+        <span id="combates" class="cardHeader">Combates más Importantes🏆</span>
+        <ol>
+            <li>Roro vs Rivers</li>
+            <li>Grefg vs IlloJuan</li>
+            <li>Plex vs Fernanfloo</li>            
+        </ol>
+    </div>
+
+    <div class="cardTable">
+        <span id="horarios" class="cardHeader">Horarios de los Combates⏰⏳</span>
+        <table>
+            <tr>
+                <th>
+                    Combate
+                </th>
+                <th>
+                    Hora
+                </th>
+                <th>
+                    Hype
+                </th>
+            </tr>
+
+            <tr>
+                <td>
+                    Roro vs Rivers
+                </td>
+                <td>
+                    21 00
+                </td>
+                <td>
+                    🌟🌟🌟
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Plex vs Fernanfloo
+                </td>
+                <td>
+                    22 00
+                </td>
+                <td>
+                    🌟🌟
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    Grefg vs Illojuan
+                </td>
+                <td>
+                    23 00
+                </td>
+                <td>
+                    🌟🌟🌟
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+    <div class="cardList">
+        <span id="ganadores" class="cardHeader">Ganadores de LVDA 6 🥇</span>
+        <form id="formElementos">
+            <p>
+                Añadir Ganador/a de la Velada <br>
+                <input placeholder="Ej: Roro">
+            </p>
+            <button type="submit">Añadir Ganador/a </button>
+        </form>
+        <ul id="listaElementos"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>

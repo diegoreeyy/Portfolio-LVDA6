@@ -1,0 +1,67 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(249, 228, 240);
+}
+
+.cardList {
+    margin-top: 30px;
+    border: 1px solid black;
+    border-radius: 0 0 10px 10px;
+    background-color: rgb(249, 192, 201);
+    box-shadow: 7px 8px 13px 7px rgba(0,0,0,0.63);
+    width: 300px;
+}
+.cardHeader {
+    background-color: rgb(250, 70, 172);
+    border-bottom: 1px solid black;
+    font-size: 20px;
+    font-weight: bold;
+    display: block;
+    padding: 5px;
+}
+.cardTable {
+    margin-top: 30px;
+    width: 320px;
+    border: 1px solid black;
+    border-radius: 0 0 7px 7px;
+    background-color: rgb(249, 192, 201);
+    box-shadow: 7px 8px 13px 7px rgba(0,0,0,0.63);
+
+}
+
+table,th,td,tr {
+    border: 1px solid black;
+    padding: 15px;
+}
+table{
+    border-collapse: collapse;
+    width: 320px;
+}
+
+form{
+    padding: 10px;
+}
+
+button {
+    background-color: rgb(250, 70, 172);
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+nav{
+    margin-bottom: 20px;
+}
+
+a{
+    background-color: rgb(250, 70, 172);
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 8px;
+}
